@@ -1,0 +1,180 @@
+# ─────────────────────────────────────────
+# PYTHON / FASTAPI BACKEND
+# ─────────────────────────────────────────
+
+# Virtual environment
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+
+# Environment variables (NEVER commit these)
+backend/.env
+backend/.env.local
+backend/.env.production
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+backend/dist/
+backend/build/
+backend/*.egg-info/
+backend/.eggs/
+*.egg
+
+# Test artifacts
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/coverage.xml
+.pytest_cache/
+
+# Alembic (keep migrations, ignore cache)
+backend/alembic/__pycache__/
+
+# Logs
+*.log
+backend/logs/
+
+# MyPy / type checking
+backend/.mypy_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test scripts (optional — remove if you want to keep them)
+backend/test_groq.py
+backend/test_graphs.py
+
+
+# ─────────────────────────────────────────
+# NODE / REACT FRONTEND
+# ─────────────────────────────────────────
+
+# Dependencies
+frontend/node_modules/
+node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Vite cache
+frontend/.vite/
+frontend/.cache/
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Editor
+frontend/.eslintcache
+
+
+# ─────────────────────────────────────────
+# DOCKER
+# ─────────────────────────────────────────
+
+# Docker volumes (local data)
+pgdata/
+docker-volumes/
+
+# Override files (keep docker-compose.yml, ignore overrides)
+docker-compose.override.yml
+docker-compose.prod.yml
+
+
+# ─────────────────────────────────────────
+# DATABASE
+# ─────────────────────────────────────────
+
+# Local DB dumps
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+
+
+# ─────────────────────────────────────────
+# ML / AI MODELS
+# ─────────────────────────────────────────
+
+# HuggingFace model cache (large files)
+backend/.cache/
+.cache/
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+
+# ─────────────────────────────────────────
+# IDE / EDITOR
+# ─────────────────────────────────────────
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+
+# ─────────────────────────────────────────
+# SECURITY — NEVER COMMIT THESE
+# ─────────────────────────────────────────
+
+# API keys / secrets
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+.secrets/
+credentials.json
+service-account.json
